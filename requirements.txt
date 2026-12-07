@@ -1,0 +1,7 @@
+streamlit
+google-genai
+requests
+pillow
+pydantic
+python-dotenv
+pymongo[srv]

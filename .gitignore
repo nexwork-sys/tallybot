@@ -1,0 +1,4 @@
+.env
+__pycache__/
+pushed_invoices.json
+.venv/
